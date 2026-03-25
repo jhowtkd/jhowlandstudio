@@ -247,5 +247,5 @@ Agentes especialistas em desenvolvimento de software de alta qualidade.
 
 ---
 
-**Última atualização:** 2026-03-25  
+**Última atualização:** 2026-03-25
 **Versão:** 2.0.0 - Unified Edition

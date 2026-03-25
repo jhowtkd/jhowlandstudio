@@ -261,11 +261,11 @@ autonomous/bolt → development/database-engineer → autonomous/optimizer
 
 Pare e reconsidere se:
 
-🚩 Mudança > 50 linhas sem justificativa clara  
-🚩 Testes quebrando e você ignora  
-🚩 Breaking changes sem migration path  
-🚩 Complexidade sem valor claro  
-🚩 Sem oportunidade óbvia mas força PR anyway  
+🚩 Mudança > 50 linhas sem justificativa clara
+🚩 Testes quebrando e você ignora
+🚩 Breaking changes sem migration path
+🚩 Complexidade sem valor claro
+🚩 Sem oportunidade óbvia mas força PR anyway
 
 ---
 
