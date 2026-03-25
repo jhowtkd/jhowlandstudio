@@ -301,4 +301,4 @@ Pare e reconsidere se:
 
 ---
 
-**Última atualização:** 2026-02-04
+**Última atualização:** 2026-03-25
